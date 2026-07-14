@@ -1,4 +1,4 @@
-﻿# AI Air Drawing
+# AI Air Drawing
 
 Draw in the air using just your hand and a webcam - no mouse, stylus, or touchscreen required.
 
@@ -28,3 +28,4 @@ Python, OpenCV, MediaPipe, NumPy
 
 ## License
 MIT License
+
